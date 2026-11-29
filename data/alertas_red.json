@@ -1,0 +1,2579 @@
+{
+ "alertas": [
+  {
+   "id": "2026-11-27-paris-parade-montaje",
+   "titulo": "Paris Parade: desvíos por montaje y posicionamiento de globos",
+   "mensaje_breve": "Desvíos desde la noche del sábado 28 por montaje de infraestructura y globos en Providencia (Huelén–Arzobispo).",
+   "fecha_inicio": "2026-11-28T20:00:00-03:00",
+   "fecha_fin": "2026-11-29T09:00:00-03:00",
+   "zona_afectada": "Plaza de la Aviación, calzada norte Av. Andrés Bello (Huelén a Arzobispo), Providencia",
+   "periodos_restriccion": [
+    {
+     "descripcion": "Segregación de 2 pistas de locomoción colectiva, calzada norte (Huelén a Arzobispo)",
+     "inicio": "2026-11-28T20:00:00-03:00",
+     "fin": "2026-11-29T02:00:00-03:00"
+    },
+    {
+     "descripcion": "Corte de Huelén poniente (norte a sur) y segregación de 2 pistas Providencia norte, Huelén a Arzobispo",
+     "inicio": "2026-11-28T22:00:00-03:00",
+     "fin": "2026-11-29T02:00:00-03:00"
+    },
+    {
+     "descripcion": "Corte en Av. Providencia, desde Manuel Montt hasta Arzobispo",
+     "inicio": "2026-11-29T02:00:00-03:00",
+     "fin": "2026-11-29T09:00:00-03:00"
+    },
+    {
+     "descripcion": "Corte en Av. Providencia con Huelén",
+     "inicio": "2026-11-29T02:00:00-03:00",
+     "fin": "2026-11-29T08:00:00-03:00"
+    }
+   ],
+   "servicios_afectados": [
+    "106",
+    "401",
+    "405",
+    "406",
+    "407",
+    "410",
+    "412",
+    "418",
+    "421",
+    "426",
+    "432N",
+    "503",
+    "517",
+    "B27"
+   ],
+   "desvios": [
+    {
+     "servicios": [
+      "406",
+      "407",
+      "426"
+     ],
+     "regreso": [
+      "RH",
+      "Providencia",
+      "Manuel Montt",
+      "Vicuña Mackenna",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "410"
+     ],
+     "regreso": [
+      "RH",
+      "Providencia",
+      "Monseñor Nuncio",
+      "Los Conquistadores",
+      "Autopista Costanera",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "B27"
+     ],
+     "retorno_anticipado": [
+      "Plaza Italia / Puente del Arzobispo"
+     ]
+    },
+    {
+     "servicios": [
+      "412",
+      "418"
+     ],
+     "regreso": [
+      "RH",
+      "Manuel Montt",
+      "Bilbao",
+      "Vicuña Mackenna",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "106",
+      "401",
+      "405",
+      "421",
+      "432N"
+     ],
+     "regreso": [
+      "RH",
+      "Manuel Montt",
+      "Bilbao",
+      "Vicuña Mackenna",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "517"
+     ],
+     "regreso": [
+      "RH",
+      "Providencia",
+      "Manuel Montt",
+      "Vicuña Mackenna",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "503"
+     ],
+     "regreso": [
+      "RH",
+      "Providencia",
+      "Manuel Montt",
+      "Vicuña Mackenna",
+      "RH"
+     ]
+    }
+   ],
+   "tipo": "desvio"
+  },
+  {
+   "id": "2026-11-27-paris-parade-desfile",
+   "titulo": "Paris Parade: desvíos durante el desfile",
+   "mensaje_breve": "Desfile navideño de globos (15° aniversario) en Providencia–Alameda: desvíos de 08:00 a 16:00 del domingo 29.",
+   "fecha_inicio": "2026-11-29T08:00:00-03:00",
+   "fecha_fin": "2026-11-29T16:00:00-03:00",
+   "zona_afectada": "Eje Providencia–Alameda, desde Av. Providencia (Plaza de la Aviación) hasta Alameda en Plaza Los Héroes (~3 km, Av. Salvador a La Moneda)",
+   "servicios_afectados": [
+    "106",
+    "113",
+    "116",
+    "125",
+    "201",
+    "201e",
+    "203",
+    "204",
+    "205",
+    "206",
+    "207",
+    "208",
+    "209",
+    "210I",
+    "210v",
+    "214",
+    "223",
+    "226",
+    "229",
+    "230",
+    "271",
+    "301",
+    "303",
+    "307",
+    "314",
+    "315e",
+    "345",
+    "385",
+    "401",
+    "403",
+    "404",
+    "405",
+    "406",
+    "407",
+    "412",
+    "418",
+    "419",
+    "421",
+    "422",
+    "423",
+    "424",
+    "426",
+    "481",
+    "503",
+    "504",
+    "505",
+    "508",
+    "513",
+    "514",
+    "516",
+    "517",
+    "518",
+    "519",
+    "B02",
+    "B15",
+    "B24",
+    "B27",
+    "I09"
+   ],
+   "desvios": [
+    {
+     "servicios": [
+      "345"
+     ],
+     "retorno_anticipado": [
+      "RH",
+      "Av. España",
+      "Sazié",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "125"
+     ],
+     "retorno_anticipado": [
+      "RH",
+      "Toesca",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "I09"
+     ],
+     "retorno_anticipado": [
+      "RH",
+      "Avenida España",
+      "Sazié",
+      "Abate Molina",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "385"
+     ],
+     "ida": [
+      "RH",
+      "Avenida España",
+      "Blanco Encalada",
+      "Plaza de Ercilla",
+      "Avenida Tupper",
+      "Avenida El Parque",
+      "Avenida Matta",
+      "RH"
+     ],
+     "regreso": [
+      "RH",
+      "Avenida Matta",
+      "Avenida El Parque",
+      "Avenida Tupper",
+      "Plaza de Ercilla",
+      "Blanco Encalada",
+      "Abate Molina",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "113"
+     ],
+     "retorno_anticipado": [
+      "RH",
+      "San Ignacio",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "303",
+      "314",
+      "315e"
+     ],
+     "retorno_anticipado": [
+      "RH",
+      "Santo Domingo",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "307"
+     ],
+     "retorno_anticipado": [
+      "RH",
+      "Santo Domingo",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "223"
+     ],
+     "retorno_anticipado": [
+      "RH",
+      "Av. Diez de Julio Huamachuco",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "505"
+     ],
+     "ida": [
+      "RH",
+      "Merced",
+      "Santa Lucia",
+      "Diagonal Paraguay",
+      "Rancagua",
+      "Antonio Varas",
+      "RH"
+     ],
+     "regreso": [
+      "RH",
+      "Bilbao",
+      "Curicó",
+      "Lira",
+      "Subercaseaux",
+      "José Miguel de la Barra",
+      "Loreto",
+      "Bellavista",
+      "Recoleta",
+      "San Antonio",
+      "Santo Domingo",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "513"
+     ],
+     "ida": [
+      "RH",
+      "Alameda",
+      "España",
+      "Blanco Encalada",
+      "Matta",
+      "San Eugenio",
+      "RH"
+     ],
+     "regreso": [
+      "RH",
+      "Vicuña Mackenna",
+      "Curicó",
+      "Tarapacá",
+      "Sazié",
+      "Abate Molina",
+      "Alameda",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "517"
+     ],
+     "ida": [
+      "RH",
+      "San Antonio",
+      "Merced",
+      "Santa Lucia",
+      "Diagonal Paraguay",
+      "Rancagua",
+      "Antonio Varas",
+      "RH"
+     ],
+     "regreso": [
+      "RH",
+      "Providencia",
+      "Manuel Montt",
+      "Bilbao",
+      "Curicó",
+      "Lira",
+      "Subercaseaux",
+      "José Miguel de la Barra",
+      "Cardenal Caro",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "106"
+     ],
+     "ida": [
+      "RH",
+      "Av. España",
+      "Av. Almirante Blanco Encalada",
+      "Plaza Ercilla",
+      "Av. Tupper",
+      "El Parque",
+      "Av. Manuel Antonio Matta",
+      "Av. Grecia",
+      "RH"
+     ],
+     "regreso": [
+      "RH",
+      "Manuel Montt",
+      "Bilbao",
+      "Curicó",
+      "Tarapacá",
+      "Sazié",
+      "Abate Molina",
+      "Alameda",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "401",
+      "405",
+      "421"
+     ],
+     "ida": [
+      "RH",
+      "Av. España",
+      "Av. Almirante Blanco Encalada",
+      "Plaza Ercilla",
+      "Av. Tupper",
+      "El Parque",
+      "Av. Manuel Antonio Matta",
+      "San Eugenio",
+      "Matta Oriente",
+      "Antonio Varas",
+      "RH"
+     ],
+     "regreso": [
+      "RH",
+      "Manuel Montt",
+      "Bilbao",
+      "Curicó",
+      "Tarapacá",
+      "Sazié",
+      "Abate Molina",
+      "Alameda",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "419",
+      "423",
+      "481"
+     ],
+     "retorno_anticipado": [
+      "Av. España",
+      "Av. Almirante Blanco Encalada",
+      "Abate Molina",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "504"
+     ],
+     "regreso": [
+      "RH",
+      "Bilbao",
+      "Curicó",
+      "Lira",
+      "Subercaseaux",
+      "José Miguel de la Barra",
+      "Loreto",
+      "Bellavista",
+      "Recoleta",
+      "San Antonio",
+      "Santo Domingo",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "508",
+      "514"
+     ],
+     "ida": [
+      "RH",
+      "Merced",
+      "Santa Lucia",
+      "Diagonal Paraguay",
+      "Rancagua",
+      "Antonio Varas",
+      "RH"
+     ],
+     "regreso": [
+      "RH",
+      "Bilbao",
+      "Curicó",
+      "Lira",
+      "Subercaseaux",
+      "José Miguel de la Barra",
+      "Loreto",
+      "Bellavista",
+      "Recoleta",
+      "San Antonio",
+      "Santo Domingo",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "516",
+      "519"
+     ],
+     "ida": [
+      "RH",
+      "Alameda",
+      "España",
+      "Blanco Encalada",
+      "Matta",
+      "Grecia",
+      "RH"
+     ],
+     "regreso": [
+      "RH",
+      "Vicuña Mackenna",
+      "Curicó",
+      "Tarapacá",
+      "Sazié",
+      "Abate Molina",
+      "Alameda",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "406",
+      "407",
+      "426"
+     ],
+     "ida": [
+      "RH",
+      "Alameda",
+      "España",
+      "Blanco Encalada",
+      "Matta",
+      "San Eugenio",
+      "Rancagua",
+      "Antonio Varas",
+      "RH"
+     ],
+     "regreso": [
+      "RH",
+      "Manuel Montt",
+      "Bilbao",
+      "Curicó",
+      "Tarapacá",
+      "Sazié",
+      "Abate Molina",
+      "Alameda",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "518"
+     ],
+     "ida": [
+      "RH",
+      "San Martín",
+      "Compañía",
+      "Merced",
+      "Santa Lucía",
+      "Diagonal Paraguay",
+      "RH"
+     ],
+     "regreso": [
+      "RH",
+      "Curicó",
+      "Lira",
+      "Subercaseaux",
+      "José Miguel de la Barra",
+      "Loreto",
+      "Bellavista",
+      "Recoleta",
+      "San Antonio",
+      "Santo Domingo",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "424"
+     ],
+     "retorno_anticipado": [
+      "RH",
+      "Alameda",
+      "España",
+      "Sazié",
+      "Abate Molina",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "422"
+     ],
+     "ida": [
+      "RH",
+      "Alameda",
+      "España",
+      "Blanco Encalada",
+      "Matta",
+      "San Eugenio",
+      "RH"
+     ],
+     "regreso": [
+      "RH",
+      "Portugal",
+      "Curicó",
+      "Tarapacá",
+      "Sazié",
+      "Abate Molina",
+      "Alameda",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "116"
+     ],
+     "retorno_anticipado": [
+      "RH",
+      "Bellavista",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "403"
+     ],
+     "retorno_anticipado": [
+      "RH",
+      "10 de Julio",
+      "Manuel Rodríguez",
+      "Santa Isabel",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "404"
+     ],
+     "retorno_anticipado": [
+      "RH",
+      "Alameda",
+      "España",
+      "Sazié",
+      "Abate Molina",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "412",
+      "418"
+     ],
+     "ida": [
+      "RH",
+      "Alameda",
+      "España",
+      "Blanco Encalada",
+      "Matta",
+      "San Eugenio",
+      "Rancagua",
+      "Antonio Varas",
+      "RH"
+     ],
+     "regreso": [
+      "RH",
+      "Manuel Montt",
+      "Bilbao",
+      "Curicó",
+      "Tarapacá",
+      "Sazié",
+      "Abate Molina",
+      "Alameda",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "B15"
+     ],
+     "retorno_anticipado": [
+      "RH",
+      "Bellavista",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "B27"
+     ],
+     "ida": [
+      "RH",
+      "Santa María",
+      "RH"
+     ],
+     "regreso": [
+      "Del Arzobispo",
+      "Bellavista",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "B02"
+     ],
+     "retorno_anticipado": [
+      "RH",
+      "Santa María",
+      "Recoleta",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "B24"
+     ],
+     "retorno_anticipado": [
+      "RH",
+      "Santa María",
+      "Recoleta",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "207",
+      "209"
+     ],
+     "retorno_anticipado": [
+      "RH",
+      "Diez de Julio",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "503"
+     ],
+     "ida": [
+      "RH",
+      "San Antonio",
+      "Merced",
+      "Santa Lucia",
+      "Diagonal Paraguay",
+      "Rancagua",
+      "Antonio Varas",
+      "RH"
+     ],
+     "regreso": [
+      "RH",
+      "Providencia",
+      "Manuel Montt",
+      "Bilbao",
+      "Curicó",
+      "Lira",
+      "Subercaseaux",
+      "José Miguel de la Barra",
+      "Bellavista",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "201"
+     ],
+     "ida": [
+      "RH",
+      "Rivera",
+      "Av. Fermín Vivaceta",
+      "Enlace Autopista Central",
+      "Autopista Central (Salida Toesca)",
+      "Av. Manuel Rodríguez",
+      "Santa Isabel",
+      "RH"
+     ],
+     "regreso": [
+      "RH",
+      "Diez de Julio Huamachuco",
+      "Av. Manuel Rodríguez",
+      "Ingreso Toesca Autopista Central",
+      "Autopista Central (Salida Balmaceda)",
+      "Fermín Vivaceta",
+      "Colón",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "201e"
+     ],
+     "retorno_anticipado": [
+      "RH",
+      "Santa Isabel",
+      "Manuel Rodríguez",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "203"
+     ],
+     "ida": [
+      "RH",
+      "Ismael Valdés Vergara",
+      "José Miguel De La Barra",
+      "Santa Lucía",
+      "Carmen",
+      "Diez de Julio",
+      "RH"
+     ],
+     "regreso": [
+      "RH",
+      "Santa Isabel",
+      "Lira",
+      "Victoria Subercaseaux",
+      "José Miguel De La Barra",
+      "Loreto",
+      "Bellavista",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "204",
+      "205",
+      "206",
+      "226",
+      "229",
+      "271"
+     ],
+     "retorno_anticipado": [
+      "RH",
+      "Diez de Julio",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "208"
+     ],
+     "ida": [
+      "RH",
+      "Santa María",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "210I",
+      "210v"
+     ],
+     "ida": [
+      "RH",
+      "España",
+      "Blanco Encalada",
+      "Plaza Ercilla",
+      "Tupper",
+      "El Parque",
+      "Av. Manuel Antonio Matta",
+      "Portugal",
+      "Miguel León Prado",
+      "RH"
+     ],
+     "regreso": [
+      "RH",
+      "Coquimbo",
+      "Portugal",
+      "Av. Manuel Antonio Matta",
+      "El Parque",
+      "Tupper",
+      "Plaza Ercilla",
+      "Bascuñán Guerrero",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "214"
+     ],
+     "ida": [
+      "RH",
+      "Santa Isabel",
+      "Lira",
+      "Victoria Subercaseaux",
+      "José Miguel de la Barra",
+      "Loreto",
+      "Bellavista",
+      "Artesanos",
+      "RH"
+     ],
+     "regreso": [
+      "RH",
+      "Santa María",
+      "Loreto",
+      "José Miguel De La Barra",
+      "Santa Lucia",
+      "Carmen",
+      "Diez de Julio Huamachuco",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "230"
+     ],
+     "ida": [
+      "RH",
+      "Av. La Paz",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "301"
+     ],
+     "ida": [
+      "RH",
+      "Balmaceda",
+      "Manuel Rodríguez",
+      "Santa Isabel",
+      "RH"
+     ],
+     "regreso": [
+      "RH",
+      "Diez de Julio",
+      "Manuel Rodríguez",
+      "San Pablo",
+      "RH"
+     ]
+    }
+   ],
+   "tipo": "desvio"
+  },
+  {
+   "id": "2026-11-27-paris-parade-desinflado",
+   "titulo": "Paris Parade: desvíos por desinflado de globos",
+   "mensaje_breve": "Desvíos entre 14:30 y 17:00 del domingo 29 por desinflado de globos en Lord Cochrane.",
+   "fecha_inicio": "2026-11-29T14:30:00-03:00",
+   "fecha_fin": "2026-11-29T17:00:00-03:00",
+   "zona_afectada": "Lord Cochrane, entre Alameda y Alonso de Ovalle",
+   "servicios_afectados": [
+    "301",
+    "509"
+   ],
+   "desvios": [
+    {
+     "servicios": [
+      "509"
+     ],
+     "ida": [
+      "RH",
+      "Diez de Julio",
+      "Manuel Rodríguez",
+      "San Pablo",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "301"
+     ],
+     "regreso": [
+      "RH",
+      "Diez de Julio",
+      "Manuel Rodríguez",
+      "San Pablo",
+      "RH"
+     ]
+    }
+   ],
+   "tipo": "desvio"
+  },
+  {
+   "id": "2026-11-28-carnaval-villa-lobito",
+   "tipo": "desvio",
+   "titulo": "Carnaval Nocturno Villa Lobito",
+   "mensaje_breve": "Desvíos por Carnaval Nocturno Villa Lobito (Huechuraba) el sábado 28 de noviembre.",
+   "fecha_inicio": "2026-11-28",
+   "fecha_fin": "2026-11-28",
+   "zona_afectada": "Huechuraba",
+   "servicios_afectados": [
+    "C18"
+   ],
+   "desvios": [
+    {
+     "servicios": [
+      "C18"
+     ],
+     "ida": [
+      "RH",
+      "La Pincoya",
+      "RH"
+     ],
+     "regreso": [
+      "RH",
+      "La Pincoya",
+      "RH"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2026-11-28-corrida-municipal-cerro-navia",
+   "tipo": "desvio",
+   "titulo": "4a Corrida Municipal",
+   "mensaje_breve": "Desvíos por 4a Corrida Municipal (Cerro Navia) el sábado 28 de noviembre.",
+   "fecha_inicio": "2026-11-28",
+   "fecha_fin": "2026-11-28",
+   "zona_afectada": "Cerro Navia",
+   "servicios_afectados": [
+    "408",
+    "505",
+    "511",
+    "J03",
+    "J05",
+    "J13"
+   ],
+   "desvios": [
+    {
+     "servicios": [
+      "408",
+      "505"
+     ],
+     "regreso": [
+      "RH",
+      "Costanera Sur",
+      "Av. La Estrella",
+      "Salvador Gutierrez",
+      "Diagonal Reny",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "J03",
+      "J05"
+     ],
+     "ida": [
+      "RH",
+      "Rodoviario",
+      "RH"
+     ],
+     "ida_2": [
+      "RH",
+      "Rodoviario",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "J13"
+     ],
+     "ida": [
+      "RH",
+      "Salvador Gutiérrez",
+      "La Estrella",
+      "Mapocho",
+      "Rodoviario",
+      "RH"
+     ],
+     "ida_2": [
+      "RH",
+      "Rodoviario",
+      "Mapocho",
+      "La Estrella",
+      "Salvador Gutiérrez",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "511"
+     ],
+     "ida": [
+      "RH",
+      "Rodoviario",
+      "RH"
+     ],
+     "regreso": [
+      "RH",
+      "Rodoviario",
+      "RH"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2026-11-28-festival-ambiental-lo-prado",
+   "tipo": "desvio",
+   "titulo": "7° Festival Ambiental",
+   "mensaje_breve": "Desvíos por 7° Festival Ambiental (Lo Prado) el sábado 28 de noviembre.",
+   "fecha_inicio": "2026-11-28",
+   "fecha_fin": "2026-11-28",
+   "zona_afectada": "Lo Prado",
+   "servicios_afectados": [
+    "412",
+    "514"
+   ],
+   "desvios": [
+    {
+     "servicios": [
+      "514"
+     ],
+     "regreso": [
+      "RH",
+      "Dorsal",
+      "Las Torres",
+      "Gral. Oscar Bonilla",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "412"
+     ],
+     "ida": [
+      "RH",
+      "Territorio Antártico",
+      "Av. Las Torres",
+      "Av. Dorsal",
+      "Av. General Juan Buendía",
+      "Av. General Óscar Bonilla",
+      "RH"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2026-11-28-corrida-nocturna-nunoa",
+   "tipo": "desvio",
+   "titulo": "Corrida Nocturna de Ñuñoa",
+   "mensaje_breve": "Desvíos por Corrida Nocturna de Ñuñoa (Ñuñoa) el sábado 28 de noviembre.",
+   "fecha_inicio": "2026-11-28",
+   "fecha_fin": "2026-11-28",
+   "zona_afectada": "Ñuñoa",
+   "servicios_afectados": [
+    "106",
+    "216",
+    "225",
+    "227",
+    "325",
+    "403",
+    "422",
+    "505",
+    "513",
+    "514",
+    "712",
+    "D01",
+    "D02",
+    "D03",
+    "D09",
+    "D15",
+    "D16"
+   ],
+   "desvios": [
+    {
+     "servicios": [
+      "106"
+     ],
+     "ida": [
+      "RH",
+      "Manuel Montt",
+      "Sucre",
+      "Av. Salvador",
+      "Av. Grecia",
+      "RH"
+     ],
+     "regreso": [
+      "RH",
+      "Av. Grecia",
+      "Av. Salvador",
+      "Santa Isabel",
+      "Antonio Varas",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "505"
+     ],
+     "ida": [
+      "RH",
+      "Av. Salvador",
+      "Av. Grecia",
+      "RH"
+     ],
+     "regreso": [
+      "RH",
+      "Av. Grecia",
+      "Av. Salvador",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "513"
+     ],
+     "ida": [
+      "RH",
+      "Av. Salvador",
+      "Av. Grecia",
+      "Los Molineros",
+      "RH"
+     ],
+     "regreso": [
+      "RH",
+      "Los Molineros",
+      "Av. Grecia",
+      "Av. Salvador",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "514"
+     ],
+     "ida": [
+      "RH",
+      "Salvador",
+      "Av. Grecia",
+      "Ramón Cruz",
+      "RH"
+     ],
+     "regreso": [
+      "RH",
+      "Ramón Cruz",
+      "Av. Grecia",
+      "Salvador",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "422"
+     ],
+     "ida": [
+      "RH",
+      "Irarrázaval",
+      "José Pedro Alessandri",
+      "Retorno",
+      "José Pedro Alessandri",
+      "Chile España",
+      "Simón Bolívar",
+      "Lynch Norte",
+      "Larraín",
+      "RH"
+     ],
+     "regreso": [
+      "RH",
+      "Fernando Castillo Velásco",
+      "Tobalaba",
+      "Echeñique",
+      "Ortúzar",
+      "Irarrázaval"
+     ]
+    },
+    {
+     "servicios": [
+      "D01"
+     ],
+     "ida": [
+      "RH",
+      "Paula Jaraquemada",
+      "Blest Gana",
+      "Javiera Carrera Sur",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "D02"
+     ],
+     "retorno_anticipado": [
+      "RH",
+      "Larrain",
+      "Ossa",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "D03"
+     ],
+     "ida": [
+      "RH",
+      "Oriental",
+      "Americo Vespucio",
+      "Grecia",
+      "San Eugenio",
+      "RH"
+     ],
+     "regreso": [
+      "RH",
+      "General Bustamante",
+      "Grecia",
+      "Americo Vespucio",
+      "Jose Arrieta",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "D09"
+     ],
+     "ida": [
+      "RH",
+      "Diagonal Las Torres",
+      "Jose Arrieta",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "D15"
+     ],
+     "ida": [
+      "RH",
+      "Simón Bolívar",
+      "Lynch Norte",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "D16"
+     ],
+     "ida": [
+      "RH",
+      "Juan Moya Morales",
+      "Montenegro",
+      "Simón Bolívar",
+      "RH"
+     ],
+     "regreso": [
+      "RH",
+      "Echeñique",
+      "Ortuzar",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "403"
+     ],
+     "ida": [
+      "RH",
+      "Av. Vicuña Mackenna",
+      "Av. Manuel Antonio Matta",
+      "Av. Grecia",
+      "Av. Los Molineros",
+      "Av. José Arrieta",
+      "Javiera Carrera Sur",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "325"
+     ],
+     "ida": [
+      "RH",
+      "Av. Grecia",
+      "Salvador",
+      "RH"
+     ],
+     "regreso": [
+      "RH",
+      "Salvador",
+      "Av. Grecia",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "225"
+     ],
+     "ida": [
+      "RH",
+      "Av. Los Molineros",
+      "Av. Grecia",
+      "Rotonda Grecia",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "216"
+     ],
+     "regreso": [
+      "RH",
+      "Av. Echeñique",
+      "El Aguilucho",
+      "Suecia",
+      "Av. Irarrázaval",
+      "Exequiel Fernández",
+      "Av. Grecia",
+      "Av. Américo Vespucio",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "227"
+     ],
+     "regreso": [
+      "RH",
+      "Exequiel Fernández",
+      "Av. Grecia",
+      "Av. Américo Vespucio",
+      "Blest Gana",
+      "Javiera Carrera Sur",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "712"
+     ],
+     "regreso": [
+      "RH",
+      "Av. Echeñique",
+      "El Aguilucho",
+      "Suecia",
+      "Av. Irarrázaval",
+      "Exequiel Fernández",
+      "Av. Grecia",
+      "RH"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2026-11-28-color-runa-lo-prado",
+   "tipo": "desvio",
+   "titulo": "The Color Runa",
+   "mensaje_breve": "Desvíos por The Color Runa (Lo Prado) el sábado 28 de noviembre.",
+   "fecha_inicio": "2026-11-28",
+   "fecha_fin": "2026-11-28",
+   "zona_afectada": "Lo Prado",
+   "servicios_afectados": [
+    "402",
+    "406",
+    "407",
+    "412",
+    "418",
+    "422",
+    "426",
+    "510",
+    "511",
+    "514",
+    "516",
+    "555",
+    "J01",
+    "J04",
+    "J08",
+    "J10",
+    "J11",
+    "J12",
+    "J13",
+    "J17",
+    "J18",
+    "J19"
+   ],
+   "desvios": [
+    {
+     "servicios": [
+      "J10"
+     ],
+     "ida": [
+      "RH",
+      "Corona Sueca",
+      "Gabriela Mistral",
+      "Quebec",
+      "Estados Unidos",
+      "San Francisco",
+      "Neptuno",
+      "Nueve de Julio",
+      "Sergio Valdovinos",
+      "Las Rejas",
+      "Nueva Imperial",
+      "RH"
+     ],
+     "regreso": [
+      "RH",
+      "Av. María Rozas Velásquez",
+      "San Pablo",
+      "Av. Tte. Cruz",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "J18"
+     ],
+     "retorno_anticipado": [
+      "RH",
+      "Neptuno",
+      "San Pablo",
+      "Las Madreselvas",
+      "Los Copihues",
+      "Neptuno",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "510",
+      "516"
+     ],
+     "ida": [
+      "RH",
+      "Teniente Cruz",
+      "Claudio Arrau",
+      "Ruta 68",
+      "Alameda",
+      "RH"
+     ],
+     "regreso": [
+      "RH",
+      "Alameda",
+      "Pajaritos",
+      "Las Torres",
+      "La Travesía",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "511"
+     ],
+     "ida": [
+      "RH",
+      "San Pablo",
+      "Neptuno",
+      "Los Copihues",
+      "San Germán",
+      "9 de Julio",
+      "María Roza Velásquez",
+      "Nva. Imperial",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "514"
+     ],
+     "ida": [
+      "RH",
+      "Bonilla",
+      "Teniente Cruz",
+      "Claudio Arrau",
+      "Ruta 68",
+      "Alameda",
+      "Retorno altura Mutual",
+      "Alameda",
+      "Las Rejas",
+      "RH"
+     ],
+     "regreso": [
+      "RH",
+      "María Roza Velásquez",
+      "San Pablo",
+      "Tupungato",
+      "Corona Sueca",
+      "Teniente Cruz",
+      "Gral. Óscar Bonilla",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "J01"
+     ],
+     "ida": [
+      "RH",
+      "Las Torres",
+      "San Pablo",
+      "Neptuno",
+      "RH"
+     ],
+     "regreso": [
+      "RH",
+      "Neptuno",
+      "San Pablo",
+      "Tupungato",
+      "Corona Sueca",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "J04"
+     ],
+     "retorno_anticipado": [
+      "RH",
+      "Las Torres",
+      "San Pablo",
+      "Neptuno",
+      "Los Copihues",
+      "Las Torres",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "J08"
+     ],
+     "ida": [
+      "RH",
+      "Teniente Cruz",
+      "Corona Sueca",
+      "Las Torres",
+      "San Pablo",
+      "Neptuno",
+      "RH"
+     ],
+     "regreso": [
+      "RH",
+      "Neptuno",
+      "San Pablo",
+      "Tupungato",
+      "Corona Sueca",
+      "Teniente Cruz",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "J13"
+     ],
+     "regreso": [
+      "RH",
+      "Neptuno",
+      "Los Copihues",
+      "San Germán",
+      "9 de Julio",
+      "María Roza Velásquez",
+      "San Pablo",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "J17"
+     ],
+     "ida": [
+      "RH",
+      "Ruta 68",
+      "Serrano",
+      "RH"
+     ],
+     "regreso": [
+      "RH",
+      "Gral. Óscar Bonilla",
+      "Teniente Cruz",
+      "Claudio Arrau",
+      "Ruta 68",
+      "Alameda",
+      "Heras",
+      "Alameda",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "J11",
+      "555"
+     ],
+     "ida": [
+      "RH",
+      "Ruta 68",
+      "Alameda",
+      "Heras",
+      "Alameda",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "J12"
+     ],
+     "regreso": [
+      "RH",
+      "Ruta 68",
+      "Alameda",
+      "Heras",
+      "Alameda",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "406",
+      "407",
+      "422",
+      "426"
+     ],
+     "ida": [
+      "RH",
+      "San Pablo",
+      "Neptuno",
+      "Los Copihues",
+      "San Germán",
+      "9 de Julio",
+      "María Roza Velásquez",
+      "San Pablo",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "412"
+     ],
+     "ida": [
+      "RH",
+      "J.J. Pérez",
+      "Apóstol Santiago",
+      "RH"
+     ],
+     "regreso": [
+      "RH",
+      "Apóstol Santiago",
+      "Mapocho",
+      "Neptuno",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "418"
+     ],
+     "ida": [
+      "RH",
+      "Av. Teniente Cruz",
+      "J.J. Pérez",
+      "Apóstol Santiago",
+      "RH"
+     ],
+     "regreso": [
+      "RH",
+      "Apóstol Santiago",
+      "Mapocho",
+      "Neptuno",
+      "San Francisco",
+      "Av. Teniente Cruz",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "402"
+     ],
+     "ida": [
+      "RH",
+      "Av. Neptuno",
+      "Camino de Loyola",
+      "Sergio Valdovinos",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "J19"
+     ],
+     "ida": [
+      "RH",
+      "Teniente Cruz",
+      "San Francisco",
+      "Neptuno",
+      "Camino Loyola",
+      "Sergio Valdovinos",
+      "María Rozas",
+      "RH"
+     ],
+     "regreso": [
+      "RH",
+      "María Rozas",
+      "Sergio Valdovinos",
+      "Camino Loyola",
+      "Neptuno",
+      "San Francisco",
+      "Teniente Cruz",
+      "RH"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2026-11-28-carnaval-cultural-magari",
+   "tipo": "desvio",
+   "titulo": "Carnaval Cultural Magari",
+   "mensaje_breve": "Desvíos por Carnaval Cultural Magari (Quilicura) el sábado 28 de noviembre.",
+   "fecha_inicio": "2026-11-28",
+   "fecha_fin": "2026-11-28",
+   "zona_afectada": "Quilicura",
+   "servicios_afectados": [
+    "314",
+    "B08",
+    "B18",
+    "B45"
+   ],
+   "desvios": [
+    {
+     "servicios": [
+      "B18"
+     ],
+     "regreso": [
+      "RH",
+      "Lo Campino",
+      "Carampangue",
+      "Nueva York",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "314"
+     ],
+     "ida": [
+      "RH",
+      "Arturo Prat",
+      "Manuel Antonio Matta",
+      "Lo Campino",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "B45"
+     ],
+     "ida": [
+      "RH",
+      "Manuel Antonio Matta",
+      "Arturo Prat",
+      "RH"
+     ],
+     "regreso": [
+      "RH",
+      "Manuel Antonio Matta",
+      "Lo Campino",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "B08"
+     ],
+     "ida": [
+      "RH",
+      "Av. Manuel Antonio Matta",
+      "RH"
+     ],
+     "regreso": [
+      "RH",
+      "Av. Manuel Antonio Matta",
+      "Arturo Prat",
+      "RH"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2026-11-28-corrida-familiar-femsa",
+   "tipo": "desvio",
+   "titulo": "Corrida Familiar FEMSA",
+   "mensaje_breve": "Desvíos por Corrida Familiar FEMSA (Huechuraba) el sábado 28 de noviembre.",
+   "fecha_inicio": "2026-11-28",
+   "fecha_fin": "2026-11-28",
+   "zona_afectada": "Huechuraba",
+   "servicios_afectados": [
+    "107",
+    "272",
+    "B15",
+    "B22",
+    "C06"
+   ],
+   "desvios": [
+    {
+     "servicios": [
+      "107"
+     ],
+     "ida": [
+      "RH",
+      "El Salto",
+      "RH"
+     ],
+     "regreso": [
+      "RH",
+      "El Salto",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "C06"
+     ],
+     "ida": [
+      "RH",
+      "El Cóndor",
+      "Del Parque",
+      "RH"
+     ],
+     "regreso": [
+      "RH",
+      "Santa Clara",
+      "Recoleta",
+      "Vespucio",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "B15",
+      "B22"
+     ],
+     "ida": [
+      "RH",
+      "Santa Clara",
+      "Recoleta",
+      "Vespucio",
+      "Las Torres",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "272"
+     ],
+     "hacia": {
+      "Ciudad Empresarial": [
+       "RH",
+       "Av. Américo Vespucio",
+       "RH"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "2026-11-28-corrida-inclusion-la-granja",
+   "tipo": "desvio",
+   "titulo": "2a Corrida por la Inclusión",
+   "mensaje_breve": "Desvíos por 2a Corrida por la Inclusión (La Granja) el sábado 28 de noviembre.",
+   "fecha_inicio": "2026-11-28",
+   "fecha_fin": "2026-11-28",
+   "zona_afectada": "La Granja",
+   "servicios_afectados": [
+    "E09",
+    "E18"
+   ],
+   "desvios": [
+    {
+     "servicios": [
+      "E09"
+     ],
+     "ida": [
+      "RH",
+      "Cardenal Raúl Silva Henríquez",
+      "Benjamín Vicuña Mackenna",
+      "Diagonal Sur Oriente",
+      "RH"
+     ],
+     "regreso": [
+      "RH",
+      "Av. Benjamín Vicuña Mackenna",
+      "Cardenal Raúl Silva Henríquez",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "E18"
+     ],
+     "ida": [
+      "RH",
+      "Rio Amazonas",
+      "Riquelme",
+      "Canto General",
+      "Av. El Parque",
+      "Max Jara",
+      "RH"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2026-11-28-corrida-no-violencia-san-ramon",
+   "tipo": "desvio",
+   "titulo": "Corrida Familiar por la no violencia contra la Mujer",
+   "mensaje_breve": "Desvíos por Corrida Familiar por la no violencia contra la Mujer (San Ramón) el sábado 28 de noviembre.",
+   "fecha_inicio": "2026-11-28",
+   "fecha_fin": "2026-11-28",
+   "zona_afectada": "San Ramón",
+   "servicios_afectados": [
+    "229",
+    "302",
+    "E18",
+    "G11",
+    "G18"
+   ],
+   "desvios": [
+    {
+     "servicios": [
+      "G18"
+     ],
+     "ida": [
+      "RH",
+      "Uruguay",
+      "Alejandro Vial",
+      "RH"
+     ],
+     "regreso": [
+      "RH",
+      "Blas Vial",
+      "Juan Antonio Ríos",
+      "Doñihue",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "G11"
+     ],
+     "hacia": {
+      "Lo Blanco": [
+       "RH",
+       "Paraguay",
+       "Santa Rosa",
+       "RH"
+      ],
+      "Lo Ovalle": [
+       "RH",
+       "Av. Américo Vespucio (al oriente)",
+       "Santa Rosa",
+       "Uruguay",
+       "RH"
+      ]
+     }
+    },
+    {
+     "servicios": [
+      "302"
+     ],
+     "ida": [
+      "RH",
+      "Ismael Tocornal",
+      "Venancia Leiva",
+      "RH"
+     ],
+     "regreso": [
+      "RH",
+      "Venancia Leiva",
+      "Ismael Tocornal",
+      "Alpatacal",
+      "Cerro Negro",
+      "Av. Ossa",
+      "Gran Avenida",
+      "Americo Vespucio",
+      "Retorno A. Vespucio",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "E18"
+     ],
+     "ida": [
+      "RH",
+      "Joaquin Edwards Bello",
+      "Av. El Observatorio",
+      "Av. La Bandera",
+      "Venancia Leiva",
+      "Ismael Tocornal",
+      "RH"
+     ],
+     "regreso": [
+      "RH",
+      "Ismael Tocornal",
+      "Venancia Leiva",
+      "Av. La Bandera",
+      "Av. El Observatorio",
+      "Joaquin Edwards Bello",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "229"
+     ],
+     "ida": [
+      "RH",
+      "Av. Américo Vespucio",
+      "Pedro Aguirre Cerda",
+      "Vicuña Mackenna",
+      "Av. Santa Rosa",
+      "Venancia Leiva",
+      "RH"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2026-11-28-cicletada-pedro-aguirre-cerda",
+   "tipo": "desvio",
+   "titulo": "Cicletada Familiar Colegio José Agustín Alfonso",
+   "mensaje_breve": "Desvíos por Cicletada Familiar Colegio José Agustín Alfonso (Pedro Aguirre Cerda) el sábado 28 de noviembre.",
+   "fecha_inicio": "2026-11-28",
+   "fecha_fin": "2026-11-28",
+   "zona_afectada": "Pedro Aguirre Cerda",
+   "servicios_afectados": [
+    "H05",
+    "H09",
+    "H24"
+   ],
+   "desvios": [
+    {
+     "servicios": [
+      "H05"
+     ],
+     "ida": [
+      "RH",
+      "Vecinal",
+      "Av. Clotario Blest",
+      "RH"
+     ],
+     "regreso": [
+      "RH",
+      "Av. Clotario Blest",
+      "Vecinal",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "H09"
+     ],
+     "ida": [
+      "RH",
+      "Av. Clotario Blest",
+      "Vecinal",
+      "RH"
+     ],
+     "regreso": [
+      "RH",
+      "Vecinal",
+      "Av. Clotario Blest",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "H24"
+     ],
+     "ida": [
+      "RH",
+      "Vecinal",
+      "RH"
+     ],
+     "regreso": [
+      "RH",
+      "Vecinal",
+      "RH"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-corrida-san-miguel",
+   "tipo": "desvio",
+   "titulo": "Corrida San Miguel 2026",
+   "mensaje_breve": "Desvíos por Corrida San Miguel 2026 (San Miguel) el domingo 29 de noviembre.",
+   "fecha_inicio": "2026-11-29",
+   "fecha_fin": "2026-11-29",
+   "zona_afectada": "San Miguel",
+   "servicios_afectados": [
+    "201",
+    "214",
+    "223",
+    "226",
+    "229",
+    "301",
+    "320",
+    "H05",
+    "H09",
+    "H12",
+    "H13",
+    "H24"
+   ],
+   "desvios": [
+    {
+     "servicios": [
+      "223",
+      "320"
+     ],
+     "ida": [
+      "RH",
+      "Nataniel Cox",
+      "Av. Isabel Riquelme",
+      "San Ignacio",
+      "Av. Salesianos (Salvador Allende)",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "301",
+      "229",
+      "201",
+      "226"
+     ],
+     "ida": [
+      "RH",
+      "Av. Isabel Riquelme",
+      "San Ignacio de Loyola",
+      "Av. La Marina",
+      "Av. José Joaquín Prieto Vial",
+      "Av. Lo Ovalle",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "H12"
+     ],
+     "regreso": [
+      "RH",
+      "Av. Isabel Riquelme",
+      "San Ignacio de Loyola",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "H13"
+     ],
+     "hacia": {
+      "Pob. Santa Olga": [
+       "RH",
+       "Av. Isabel Riquelme",
+       "San Ignacio de Loyola",
+       "RH"
+      ]
+     }
+    },
+    {
+     "servicios": [
+      "214"
+     ],
+     "regreso": [
+      "RH",
+      "Av. Isabel Riquelme",
+      "San Ignacio de Loyola",
+      "Av. La Marina",
+      "Av. José Joaquín Prieto Vial",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "H09"
+     ],
+     "ida": [
+      "RH",
+      "Gran Avenida José Miguel Carrera",
+      "Av. Carlos Valdovinos",
+      "Av. Santa Rosa",
+      "Alcalde Pedro Alarcón",
+      "Chiloé",
+      "RH"
+     ],
+     "regreso": [
+      "RH",
+      "Av. Santa Rosa",
+      "Av. Lo Ovalle",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "H05"
+     ],
+     "ida": [
+      "RH",
+      "Av. Santa Rosa",
+      "Av. Lo Ovalle",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "H24"
+     ],
+     "ida": [
+      "RH",
+      "Av. Santa Rosa",
+      "Av. Lo Ovalle",
+      "Av. José Joaquín Prieto Vial",
+      "RH"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-corrida-familiar-san-bernardo",
+   "tipo": "desvio",
+   "titulo": "Corrida Familiar 2026",
+   "mensaje_breve": "Desvíos por Corrida Familiar 2026 (San Bernardo) el domingo 29 de noviembre.",
+   "fecha_inicio": "2026-11-29",
+   "fecha_fin": "2026-11-29",
+   "zona_afectada": "San Bernardo",
+   "servicios_afectados": [
+    "201",
+    "201e",
+    "F03",
+    "G07",
+    "G08",
+    "G09",
+    "G22",
+    "G27",
+    "G28"
+   ],
+   "desvios": [
+    {
+     "servicios": [
+      "G07"
+     ],
+     "ida": [
+      "RH",
+      "Barros Arana",
+      "Avenida Colón Norte",
+      "Freire",
+      "RH"
+     ],
+     "regreso": [
+      "RH",
+      "Urmeneta",
+      "Covadonga",
+      "Avenida América",
+      "Eyzaguirre",
+      "Eucaliptus",
+      "Barros Arana",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "G08"
+     ],
+     "ida": [
+      "RH",
+      "Freire",
+      "Alfonso Donoso",
+      "Barros Arana",
+      "Avenida Colón Norte",
+      "Freire",
+      "RH"
+     ],
+     "regreso": [
+      "RH",
+      "Urmeneta",
+      "Covadonga",
+      "Avenida América",
+      "Eyzaguirre",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "G09"
+     ],
+     "hacia": {
+      "Lo Blanco": [
+       "RH",
+       "Avenida Colón Sur",
+       "RH"
+      ],
+      "Lo Espejo": [
+       "RH",
+       "Avenida Colón Norte",
+       "RH"
+      ]
+     }
+    },
+    {
+     "servicios": [
+      "G22"
+     ],
+     "ida": [
+      "RH",
+      "Eucaliptus",
+      "Av. Presidente Jorge Alessandri Rodríguez",
+      "San Alfonso",
+      "Maipú",
+      "RH"
+     ],
+     "regreso": [
+      "RH",
+      "Av. América",
+      "Eyzaguirre",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "G27"
+     ],
+     "hacia": {
+      "San Bernardo": [
+       "RH",
+       "San José",
+       "Maipú",
+       "O'Higgins",
+       "RH"
+      ]
+     }
+    },
+    {
+     "servicios": [
+      "F03"
+     ],
+     "regreso": [
+      "RH",
+      "Colón Sur",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "G28"
+     ],
+     "ida": [
+      "RH",
+      "San Martín",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "201"
+     ],
+     "ida": [
+      "RH",
+      "Av. Colón Sur",
+      "San Martín",
+      "Condell",
+      "Ducaud",
+      "San José",
+      "RH"
+     ],
+     "regreso": [
+      "RH",
+      "Barros Arana",
+      "Pinto",
+      "RH"
+     ]
+    },
+    {
+     "servicios": [
+      "201e"
+     ],
+     "ida": [
+      "RH",
+      "Av. Colón Sur",
+      "San Martín",
+      "Condell",
+      "Ducaud",
+      "San José",
+      "RH"
+     ],
+     "regreso": [
+      "RH",
+      "Barros Arana",
+      "Pinto",
+      "12 de Febrero",
+      "Urmeneta",
+      "RH"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-refuerzo-a-perfect-circle",
+   "tipo": "refuerzo",
+   "titulo": "Refuerzo por concierto A Perfect Circle",
+   "mensaje_breve": "Buses reforzados (con X) para el regreso del concierto, desde las 23:00 del domingo 29.",
+   "fecha_inicio": "2026-11-29T23:00:00-03:00",
+   "fecha_fin": "2026-11-30T00:30:00-03:00",
+   "zona_afectada": "Hipódromo Chile",
+   "servicios_afectados": [
+    "308x",
+    "B27x",
+    "201x"
+   ],
+   "refuerzos": [
+    {
+     "servicio": "308x",
+     "punto_inicio": "Independencia con Hipódromo Chile",
+     "destino": "Lo Marcoleta"
+    },
+    {
+     "servicio": "B27x",
+     "punto_inicio": "Parada 6 / Metro Plaza Chacabuco (PB1960), Av. Independencia con Venecia",
+     "destino": "Metro Salvador"
+    },
+    {
+     "servicio": "201x",
+     "punto_inicio": "Parada 6 / Metro Plaza Chacabuco (PB1960), Av. Independencia con Venecia",
+     "destino": "San Bernardo"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-26-refuerzo-fauna-primavera",
+   "tipo": "refuerzo",
+   "titulo": "Refuerzo por festival Fauna Primavera",
+   "mensaje_breve": "Servicio 116x reforzado de 00:00 a 01:00 los días del festival (26, 27 y 28 de noviembre).",
+   "fecha_inicio": "2026-11-26T00:00:00-03:00",
+   "fecha_fin": "2026-11-29T01:00:00-03:00",
+   "zona_afectada": "Parque Ciudad Empresarial",
+   "servicios_afectados": [
+    "116x"
+   ],
+   "refuerzos": [
+    {
+     "servicio": "116x",
+     "punto_inicio": "Santa Clara con Los Jardines",
+     "destino": "Alameda con San Francisco (Santiago)",
+     "horario": "00:00 a 01:00",
+     "dias": [
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-28"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-refuerzo-claro-arena",
+   "tipo": "refuerzo",
+   "titulo": "Refuerzo por partido Universidad Católica vs Huachipato",
+   "mensaje_breve": "Buses reforzados (con X) para el regreso de hinchas, entre 20:00 y 21:00 del domingo 29.",
+   "fecha_inicio": "2026-11-29T20:00:00-03:00",
+   "fecha_fin": "2026-11-29T21:00:00-03:00",
+   "zona_afectada": "Estadio Claro Arena",
+   "servicios_afectados": [
+    "C02x",
+    "C02cx",
+    "421x"
+   ],
+   "refuerzos": [
+    {
+     "servicio": "C02x",
+     "punto_inicio": "Camino El Alba, frente al DUOC",
+     "destino": "Metro Los Dominicos"
+    },
+    {
+     "servicio": "C02cx",
+     "punto_inicio": "Camino El Alba, frente al DUOC",
+     "destino": "Metro Los Dominicos"
+    },
+    {
+     "servicio": "421x",
+     "punto_inicio": "Camino El Alba / esq. Avenida La Plaza (PC1320)",
+     "destino": "Maipú"
+    }
+   ]
+  }
+ ]
+}
