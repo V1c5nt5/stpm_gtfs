@@ -1,14 +1,12 @@
 {
-  "version": "v1.0.6.50.1",
-  "fecha": "13/10/26",
-  "cambios": [
-    "Mejora en la detección del Plan Contingencia Red."
-  ],
+  "version": "2026.11.29",
+  "fecha": "2026-11-29",
   "archivos": {
-    "gtfs": "GTFS_20261003.zip",
-    "deco": "DECO_VIGENTES_20261031.csv",
-    "registro": "REGISTRO_28_10_26.json",
-    "contingencia": "contingencia.json",
-    "terminales": "GeoJson.geojson"
+    "gtfs": "GTFS_20261118.zip",
+    "deco": "DECO_VIGENTES_20261129.csv",
+    "registro": "REGISTRO_18_11_26.json",
+    "terminales": "GeoJson.geojson",
+    "codigos": "codigos.json",
+    "alertas": "alertas_red.json"
   }
 }
