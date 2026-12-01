@@ -1,0 +1,12 @@
+{
+  "apoyos": [
+    {
+      "id": "l1-tobalaba-baquedano",
+      "activo": false,
+      "linea": "L1",
+      "origen": "Tobalaba",
+      "destino": "Baquedano",
+      "direccion": "San Pablo"
+    }
+  ]
+}
