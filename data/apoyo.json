@@ -2,7 +2,7 @@
   "apoyos": [
     {
       "id": "l1-tobalaba-baquedano",
-      "activo": false,
+      "activo": true,
       "linea": "L1",
       "origen": "Tobalaba",
       "destino": "Baquedano",
