@@ -2,7 +2,7 @@
   "version": "2026.11.29",
   "fecha": "2026-11-29",
   "archivos": {
-    "gtfs": "GTFS_20261118.zip",
+    "gtfs": "GTFS_20261114.zip",
     "deco": "DECO_VIGENTES_20261129.csv",
     "registro": "REGISTRO_18_11_26.json",
     "terminales": "GeoJson.geojson",
