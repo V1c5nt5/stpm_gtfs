@@ -24,6 +24,12 @@
       "apoyan": [
         {"codigo": "T1235 C3 00R", "sentido": "Retorno"}
       ]
+    },
+        {
+      "servicio": "421",
+      "apoyan": [
+        {"codigo": "T1321 C2 00I", "sentido": "Ida"}
+      ]
     }
   ]
 }
