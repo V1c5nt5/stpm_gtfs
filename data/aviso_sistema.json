@@ -1,6 +1,6 @@
 {
   "activo": true,
   "nivel": "informacion",
-  "titulo": "Feriado",
-  "mensaje": "Nos encontramos ad-portas del feriado del Martes 8 de Diciembre. Recuerda planificar tus viajes en el transporte público, varios de tus recorridos podrían no presentar funcionamiento."
+  "titulo": "¿Problemas con el sistema de posicionamiento en tiempo real?",
+  "mensaje": "En ocasiones, el sistema de posicionamiento en tiempo real puede presentar interrupciones o demoras en la actualización de los buses. Si esto ocurre, espera aproximadamente 30 segundos y vuelve a intentarlo. El servicio podría restablecerse automáticamente y permitirte visualizar correctamente la ubicación de los buses."
 }
