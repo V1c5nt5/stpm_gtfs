@@ -1,1 +1,22 @@
-
+{
+  "apoyos": [
+    {
+      "id": "l5",
+      "activo": true,
+      "linea": "L5",
+      "origen": "Rodrigo de Araya",
+      "destino": "Vicente Valdés",
+      "direccion": "Vicente Valdés",
+      "codigos": []
+    },
+    {
+      "id": "l5-1",
+      "activo": true,
+      "linea": "L5",
+      "origen": "Vicente Valdés",
+      "destino": "Rodrigo de Araya",
+      "direccion": "Plaza de Maipú",
+      "codigos": []
+    }
+  ]
+}
