@@ -2,7 +2,7 @@
   "apoyos": [
     {
       "id": "l5",
-      "activo": true,
+      "activo": false,
       "linea": "L5",
       "origen": "Rodrigo de Araya",
       "destino": "Vicente Valdés",
