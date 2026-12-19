@@ -8,15 +8,6 @@
       "destino": "Vicente Valdés",
       "direccion": "Vicente Valdés",
       "codigos": ["T1990 00I"]
-    },
-    {
-      "id": "l5-1",
-      "activo": true,
-      "linea": "L5",
-      "origen": "Vicente Valdés",
-      "destino": "Rodrigo de Araya",
-      "direccion": "Plaza de Maipú",
-      "codigos": ["T1990 00I"]
     }
   ]
 }
